@@ -1,0 +1,12 @@
+sig: d80b96a3004c61945aa4aa31c0634873c213b3faa0b8bd08f75deaa1a80e0dcdfc6c9c4e4327d2366544e3147f3000930fce044546e4a8dbffe42e314ca47e07
+nntp2: 1
+author: 4d7695191c6e5b2e151d636bd7cef7d7278ba98920915af8dd287a24a885dbea
+id: 87fd59acabf679b033f1b72817807ac3
+version: 1
+created: 2026-12-13T20:08:10Z
+type: text/markdown
+title: bananas
+
+ - are good
+ - get ripe
+ - and pb
