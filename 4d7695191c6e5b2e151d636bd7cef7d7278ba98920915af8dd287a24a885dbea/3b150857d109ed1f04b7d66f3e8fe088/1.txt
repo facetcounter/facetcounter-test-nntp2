@@ -1,0 +1,10 @@
+sig: 5bfa6d7314ecda02ee45556486814721b3c5c5eb92b8727b40d5a8aad975a01c71af04199ff8b919fd1f893b90561e4a51deddd0f01cef95a4ca4b4e87e70c0f
+nntp2: 1
+author: 4d7695191c6e5b2e151d636bd7cef7d7278ba98920915af8dd287a24a885dbea
+id: 3b150857d109ed1f04b7d66f3e8fe088
+version: 1
+created: 2026-12-18T01:26:29Z
+type: text/markdown
+title: hey phil long time no see
+
+what's up
