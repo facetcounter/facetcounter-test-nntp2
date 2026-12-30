@@ -1,0 +1,13 @@
+sig: 8a40bf4c525e493a6f18113ee915c2d4e731e3270bb8ebe9a20ab9f5270a2ce2e467717173befde96a1379d3a23c9f932cb517a80c020743cb7f78183bf6b10e
+nntp2: 1
+author: 4d7695191c6e5b2e151d636bd7cef7d7278ba98920915af8dd287a24a885dbea
+id: 8d469d77d4ec36de400c0685e9d98b68
+version: 1
+created: 2026-12-29T04:57:27Z
+type: text/markdown
+title: Eternity
+
+He who binds to himself a joy
+Does the winged life destroy;
+But he who kisses the joy as it flies
+Lives in eternity's sun rise.
