@@ -1,0 +1,9 @@
+sig: fec0068376c9fed22a45428d7b53bc93f150c4fb2f6b09b7f96b1a9d8506634cd96c99229ab2e0a3d17c13bc825edd55dc8882e77f79b3a29007ad88ad614702
+nntp2: 1
+author: 4d7695191c6e5b2e151d636bd7cef7d7278ba98920915af8dd287a24a885dbea
+id: 92568dfe64a58f61feffdebcabf08308
+version: 1
+created: 2026-12-31T22:27:55Z
+type: text/markdown
+
+talking to myself
